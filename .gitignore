@@ -1,5 +1,5 @@
 outputs/
-python-env-base/
+python-base-env/
 *.mod
 old_codes/
 abp_dynamics

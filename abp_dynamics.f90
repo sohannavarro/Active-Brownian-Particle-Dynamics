@@ -14,7 +14,6 @@ program abp_dynamics
         integer(8) :: io, seed, i, unit_input, unit_output, unit_msd, system
         real(8) :: R, T, viscosity, kb, omega, v_self, D_T, D_R, pi, dt, L
         real(8), allocatable :: time(:), positions(:,:), phi(:)
-        real :: w_x, w_y, w_phi
         integer(8) :: n_points
         real(8), allocatable :: msd(:)
         character(30) :: input_file, output_file, output_file_msd
@@ -55,7 +54,7 @@ program abp_dynamics
         print*, 'Entering loop!'
         
         call dynamics(n_points, positions, phi, time, dt, omega, v_self, D_T, D_R, unit_output,&
-                system)     
+                system, L)     
                 
         print*, 'Ended loop!'
         close(unit=unit_output)

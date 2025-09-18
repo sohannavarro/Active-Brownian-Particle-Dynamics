@@ -36,8 +36,7 @@ this will generate a .pdf file.
 Plotting scripts:
 - [Python 3] (https://www.python.org)
   - [NumPy](https://numpy.org/)
-  - [Matplotlib](https://matplotlib.org/)
-  - [SciPy](https://scipy.org/)
+  - [Matplotlib](https://matplotlib.org/) 
 - [cm-super TeX font package](https://ctan.org/pkg/cm-super)
 
 ## Credits

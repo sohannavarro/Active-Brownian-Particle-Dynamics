@@ -23,5 +23,5 @@ clean:
 	rm abp_dynamics 
 
 fullclean:
-	rm abp_dynamics *.mod *.out
+	rm abp_dynamics *.mod 
 

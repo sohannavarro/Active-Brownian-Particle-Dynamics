@@ -69,6 +69,5 @@ plt.ylim(y_min, y_max)
 plt.xlabel('x(m)')
 plt.ylabel('y(m)')
 plt.savefig(plot_file, bbox_inches='tight', dpi=300)
-plt.show()
 
 print(f"Plot saved as: {plot_file}")

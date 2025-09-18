@@ -31,8 +31,17 @@ program abp_dynamics
         call setr1279(seed)
         
         print*, 'Parameters from the input file: '
-        print*, 'R = ', R, ', T = ', T,', eta = ', viscosity, ', kb = ', kb, ', v_prop = ', v_self,&
-        ', omega = ', omega, ', dt = ', dt, ', n_points = ', n_points, ', seed = ', seed
+        print*, 'R = ', R
+        print*, 'T = ', T
+        print*, 'viscosity = ', viscosity
+        print*, 'kb = ', kb
+        print*, 'v_prop = ', v_self
+        print*, 'omega = ', omega
+        print*, 'dt = ', dt
+        print*, 'n_points = ', n_points
+        print*, 'seed = ', seed
+        print*, 'system = ', system
+        print*, 'L = ', L
 
         allocate(time(n_points))
         allocate(positions(n_points, 2))

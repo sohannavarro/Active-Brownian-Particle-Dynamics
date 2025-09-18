@@ -19,15 +19,14 @@ subroutine dynamics(n_points, positions, phi, time, dt, omega, v_self, D_T, D_R,
                         if (system .eq. 1) then
                                 call square_boundary_conditions(i+1, positions, L)
                         else if (system .eq. 2) then
-                                call circle_boundary_conditions(i+1, positions, phi, L, dt, v_self)
+                                call circle_boundary_conditions(i+1, positions, L, dt)
                         else
                                 print*, 'System type not valid! Refer to parameters.nml file to correct it. Terminating run.'
                                 stop
                         end if
                 end if
-		write(unit=unit_output, fmt=*) time(i+1), positions(i+1,1), positions(i+1,2),&
+                write(unit=unit_output, fmt=*) time(i+1), positions(i+1,1), positions(i+1,2),&
                         phi(i+1)
-		
         end do
 end subroutine
 
@@ -64,13 +63,13 @@ subroutine square_boundary_conditions(i, positions, L)
         end if
 end subroutine
 
-subroutine circle_boundary_conditions(i, positions, phi, L, dt, v_self)
+subroutine circle_boundary_conditions(i, positions, L, dt)
     implicit none
     integer(8), intent(in) :: i
-    real(8), intent(inout), allocatable :: positions(:,:), phi(:)
-    real(8), intent(in) :: L, dt, v_self
+    real(8), intent(inout), allocatable :: positions(:,:)
+    real(8), intent(in) :: L, dt
     
-    real(8) :: r, r_prev, f, discriminant
+    real(8) :: r, f, discriminant
     real(8) :: dx, dy, vx, vy
     real(8) :: nx, ny, dot_product
     real(8) :: x_wall, y_wall, remaining_time

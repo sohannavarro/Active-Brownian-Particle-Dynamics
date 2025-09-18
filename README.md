@@ -21,12 +21,14 @@ files that will be stored in the folder `outputs`. There will be a `positions.ou
 (position of the ABP over all times) and an `msd.out` file (with the mean squared 
 displacement obtained for all times).
 
-To plot the MSD, one must refer to the `plot` folder and run:
+To plot the trajectory or the MSD, one should run:
 
-	$ python3 plot_msd.py
+    $ make plot_traj
+    $ make plot_msd
+    $ make all_plots
 
-this will generate a .pdf file.
-
+depending on the desired plots.
+   
 ## Dependencies
 
 `abp_dynamics`:
